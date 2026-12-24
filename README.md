@@ -1,8 +1,5 @@
 # Insulin Dosage Estimation (Regression)
 
-Machine Learning Course Project
-Helwan National University, Faculty of Computers and Information Technology
-Fall Semester 2026/2027
 
 ## About the Project
 
